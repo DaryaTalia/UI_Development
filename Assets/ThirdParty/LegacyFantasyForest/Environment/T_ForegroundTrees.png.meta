@@ -1,0 +1,4719 @@
+fileFormatVersion: 2
+guid: f012882e917c8bc43821e4948dd505ff
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2474277644230405706
+    second: T_ForegroundTrees_0
+  - first:
+      213: -1279858953383141448
+    second: T_ForegroundTrees_1
+  - first:
+      213: 4216990538915555792
+    second: T_ForegroundTrees_2
+  - first:
+      213: 3553486583482440566
+    second: T_ForegroundTrees_3
+  - first:
+      213: -4850964254751216456
+    second: T_ForegroundTrees_4
+  - first:
+      213: 8019899362360641730
+    second: T_ForegroundTrees_5
+  - first:
+      213: 7971226096631257042
+    second: T_ForegroundTrees_6
+  - first:
+      213: 966289608857933714
+    second: T_ForegroundTrees_7
+  - first:
+      213: 3522715754430502500
+    second: T_ForegroundTrees_8
+  - first:
+      213: 5694297150445148425
+    second: T_ForegroundTrees_9
+  - first:
+      213: 5029377400498074644
+    second: T_ForegroundTrees_10
+  - first:
+      213: -5096833431214803327
+    second: T_ForegroundTrees_11
+  - first:
+      213: 7153433136647680846
+    second: T_ForegroundTrees_12
+  - first:
+      213: 6287272190258531985
+    second: T_ForegroundTrees_13
+  - first:
+      213: 7541289486124440664
+    second: T_ForegroundTrees_14
+  - first:
+      213: -3063264063647045191
+    second: T_ForegroundTrees_15
+  - first:
+      213: -9172517806567888854
+    second: T_ForegroundTrees_16
+  - first:
+      213: 1516124338146846927
+    second: T_ForegroundTrees_17
+  - first:
+      213: 8515300898847232117
+    second: T_ForegroundTrees_18
+  - first:
+      213: -2479105903136701075
+    second: T_ForegroundTrees_19
+  - first:
+      213: 1884887269206567290
+    second: T_ForegroundTrees_20
+  - first:
+      213: 6529370337932966550
+    second: T_ForegroundTrees_21
+  - first:
+      213: 6536496413586642936
+    second: T_ForegroundTrees_22
+  - first:
+      213: 7486197974992742945
+    second: T_ForegroundTrees_23
+  - first:
+      213: -465625732041150362
+    second: T_ForegroundTrees_24
+  - first:
+      213: -8899301736010373029
+    second: T_ForegroundTrees_25
+  - first:
+      213: 4792400573668012855
+    second: T_ForegroundTrees_26
+  - first:
+      213: 5730848440279161889
+    second: T_ForegroundTrees_27
+  - first:
+      213: -6561293004990105470
+    second: T_ForegroundTrees_28
+  - first:
+      213: 1952815428807429933
+    second: T_ForegroundTrees_29
+  - first:
+      213: 1744364828898585381
+    second: T_ForegroundTrees_30
+  - first:
+      213: 7676088440040717314
+    second: T_ForegroundTrees_31
+  - first:
+      213: 1320429901571481285
+    second: T_ForegroundTrees_32
+  - first:
+      213: -131852566084357698
+    second: T_ForegroundTrees_33
+  - first:
+      213: 4097849607210096693
+    second: T_ForegroundTrees_34
+  - first:
+      213: -8759603842779286199
+    second: T_ForegroundTrees_35
+  - first:
+      213: 6768699767954087118
+    second: T_ForegroundTrees_36
+  - first:
+      213: -4278118313718712498
+    second: T_ForegroundTrees_37
+  - first:
+      213: -5103139376189108086
+    second: T_ForegroundTrees_38
+  - first:
+      213: 2573687782956629912
+    second: T_ForegroundTrees_39
+  - first:
+      213: -2215072396868723691
+    second: T_ForegroundTrees_40
+  - first:
+      213: -9140681653441153334
+    second: T_ForegroundTrees_41
+  - first:
+      213: -1453734217769605080
+    second: T_ForegroundTrees_42
+  - first:
+      213: -4665006362951411140
+    second: T_ForegroundTrees_43
+  - first:
+      213: -6487799798851611734
+    second: T_ForegroundTrees_44
+  - first:
+      213: -4861461142430096564
+    second: T_ForegroundTrees_45
+  - first:
+      213: -5251681988863867026
+    second: T_ForegroundTrees_46
+  - first:
+      213: -370272064885230151
+    second: T_ForegroundTrees_47
+  - first:
+      213: -803903344130431989
+    second: T_ForegroundTrees_48
+  - first:
+      213: -1028311389227945602
+    second: T_ForegroundTrees_49
+  - first:
+      213: -5172779897605810983
+    second: T_ForegroundTrees_50
+  - first:
+      213: 8310730921340532385
+    second: T_ForegroundTrees_51
+  - first:
+      213: -6341656856979571479
+    second: T_ForegroundTrees_52
+  - first:
+      213: -8268088555964268638
+    second: T_ForegroundTrees_53
+  - first:
+      213: 7888172691312673506
+    second: T_ForegroundTrees_54
+  - first:
+      213: -471276363462079331
+    second: T_ForegroundTrees_55
+  - first:
+      213: 1938479954454252613
+    second: T_ForegroundTrees_56
+  - first:
+      213: 5973768809377424389
+    second: T_ForegroundTrees_57
+  - first:
+      213: -5585161095810097752
+    second: T_ForegroundTrees_58
+  - first:
+      213: 1643400483894647467
+    second: T_ForegroundTrees_59
+  - first:
+      213: 7531672343637459131
+    second: T_ForegroundTrees_60
+  - first:
+      213: -3457894979311725621
+    second: T_ForegroundTrees_61
+  - first:
+      213: 6829582629977323939
+    second: T_ForegroundTrees_62
+  - first:
+      213: 3779261407466487704
+    second: T_ForegroundTrees_63
+  - first:
+      213: 6133942803836841825
+    second: T_ForegroundTrees_64
+  - first:
+      213: 2763515439263351340
+    second: T_ForegroundTrees_65
+  - first:
+      213: 8114563725109983517
+    second: T_ForegroundTrees_66
+  - first:
+      213: -2390437552587199503
+    second: T_ForegroundTrees_67
+  - first:
+      213: -8048125345247618430
+    second: T_ForegroundTrees_68
+  - first:
+      213: 1331356513853592386
+    second: T_ForegroundTrees_69
+  - first:
+      213: 4642105351955039353
+    second: T_ForegroundTrees_70
+  - first:
+      213: 4801477913748013644
+    second: T_ForegroundTrees_71
+  - first:
+      213: -673546767136501869
+    second: T_ForegroundTrees_72
+  - first:
+      213: -7886216623822297340
+    second: T_ForegroundTrees_73
+  - first:
+      213: 2201114506407304400
+    second: T_ForegroundTrees_74
+  - first:
+      213: 4952439431896863437
+    second: T_ForegroundTrees_75
+  - first:
+      213: 5014093767742046270
+    second: T_ForegroundTrees_76
+  - first:
+      213: -3416572484331283638
+    second: T_ForegroundTrees_77
+  - first:
+      213: 3811748503901927157
+    second: T_ForegroundTrees_78
+  - first:
+      213: 2985718170628162335
+    second: T_ForegroundTrees_79
+  - first:
+      213: -5717599428791232411
+    second: T_ForegroundTrees_80
+  - first:
+      213: 3024106374845705116
+    second: T_ForegroundTrees_81
+  - first:
+      213: -2009296449474793232
+    second: T_ForegroundTrees_82
+  - first:
+      213: -7071120911961476339
+    second: T_ForegroundTrees_83
+  - first:
+      213: 714769035970998084
+    second: T_ForegroundTrees_84
+  - first:
+      213: -4517512145259151533
+    second: T_ForegroundTrees_85
+  - first:
+      213: 4172734361601528790
+    second: T_ForegroundTrees_86
+  - first:
+      213: 2520263319064726158
+    second: T_ForegroundTrees_87
+  - first:
+      213: -4873974292369777673
+    second: T_ForegroundTrees_88
+  - first:
+      213: -5382410883967917171
+    second: T_ForegroundTrees_89
+  - first:
+      213: 7485585348366947149
+    second: T_ForegroundTrees_90
+  - first:
+      213: 6724777249713497730
+    second: T_ForegroundTrees_91
+  - first:
+      213: 2291049271805700124
+    second: T_ForegroundTrees_92
+  - first:
+      213: -2497452565232748792
+    second: T_ForegroundTrees_93
+  - first:
+      213: 6059080460270680270
+    second: T_ForegroundTrees_94
+  - first:
+      213: -918200617840944171
+    second: T_ForegroundTrees_95
+  - first:
+      213: -2532866268158253914
+    second: T_ForegroundTrees_96
+  - first:
+      213: -3824834230832505314
+    second: T_ForegroundTrees_97
+  - first:
+      213: 8515483938889019621
+    second: T_ForegroundTrees_98
+  - first:
+      213: -4883297492017739853
+    second: T_ForegroundTrees_99
+  - first:
+      213: -3706455860249095065
+    second: T_ForegroundTrees_100
+  - first:
+      213: 6295965017489473921
+    second: T_ForegroundTrees_101
+  - first:
+      213: 1290851525001607737
+    second: T_ForegroundTrees_102
+  - first:
+      213: 7087557982645659947
+    second: T_ForegroundTrees_103
+  - first:
+      213: 2172368435297420170
+    second: T_ForegroundTrees_104
+  - first:
+      213: -4975684036880148224
+    second: T_ForegroundTrees_105
+  - first:
+      213: -5244133905596044515
+    second: T_ForegroundTrees_106
+  - first:
+      213: -7148708831743038415
+    second: T_ForegroundTrees_107
+  - first:
+      213: -4495695976298356030
+    second: T_ForegroundTrees_108
+  - first:
+      213: 8920718252023417530
+    second: T_ForegroundTrees_109
+  - first:
+      213: -479539752988656970
+    second: T_ForegroundTrees_110
+  - first:
+      213: -7849486521986293376
+    second: T_ForegroundTrees_111
+  - first:
+      213: -8505738925408841583
+    second: T_ForegroundTrees_112
+  - first:
+      213: -4358459366324298810
+    second: T_ForegroundTrees_113
+  - first:
+      213: 1473225151632175827
+    second: T_ForegroundTrees_114
+  - first:
+      213: 7854926131648419042
+    second: T_ForegroundTrees_115
+  - first:
+      213: 253918094176559722
+    second: T_ForegroundTrees_116
+  - first:
+      213: 343057719887418949
+    second: T_ForegroundTrees_117
+  - first:
+      213: -6605356621635873358
+    second: T_ForegroundTrees_118
+  - first:
+      213: -1610645297202345180
+    second: T_ForegroundTrees_119
+  - first:
+      213: 3293606059794205105
+    second: T_ForegroundTrees_120
+  - first:
+      213: 1316714842116256270
+    second: T_ForegroundTrees_121
+  - first:
+      213: 1390242381180367843
+    second: T_ForegroundTrees_122
+  - first:
+      213: 2223465788989239438
+    second: T_ForegroundTrees_123
+  - first:
+      213: 3632648359141235856
+    second: T_ForegroundTrees_124
+  - first:
+      213: -1360016223483921849
+    second: T_ForegroundTrees_125
+  - first:
+      213: -2661867331134319629
+    second: T_ForegroundTrees_126
+  - first:
+      213: -5929825225769925134
+    second: T_ForegroundTrees_127
+  - first:
+      213: 3545931368366823627
+    second: T_ForegroundTrees_128
+  - first:
+      213: 6068535720409234444
+    second: T_ForegroundTrees_129
+  - first:
+      213: 2506922707097229376
+    second: T_ForegroundTrees_130
+  - first:
+      213: -2280165859186681229
+    second: T_ForegroundTrees_131
+  - first:
+      213: 9212561539962420106
+    second: T_ForegroundTrees_132
+  - first:
+      213: -5126652370115428245
+    second: T_ForegroundTrees_133
+  - first:
+      213: 4644707573661924727
+    second: T_ForegroundTrees_134
+  - first:
+      213: -56027614279545087
+    second: T_ForegroundTrees_135
+  - first:
+      213: -6463495834645839887
+    second: T_ForegroundTrees_136
+  - first:
+      213: -5013054870796823255
+    second: T_ForegroundTrees_137
+  - first:
+      213: 1157523291060884402
+    second: T_ForegroundTrees_138
+  - first:
+      213: 8436438501938041742
+    second: T_ForegroundTrees_139
+  - first:
+      213: 1788716075416099680
+    second: T_ForegroundTrees_140
+  - first:
+      213: 4242284616866982260
+    second: T_ForegroundTrees_141
+  - first:
+      213: -5999845782834507937
+    second: T_ForegroundTrees_142
+  - first:
+      213: -8223752381868269796
+    second: T_ForegroundTrees_143
+  - first:
+      213: 548411761851296064
+    second: T_ForegroundTrees_144
+  - first:
+      213: -3097636506551322124
+    second: T_ForegroundTrees_145
+  - first:
+      213: -3579823847158111157
+    second: T_ForegroundTrees_146
+  - first:
+      213: 4676913333195160089
+    second: T_ForegroundTrees_147
+  - first:
+      213: -4751816095912761555
+    second: T_ForegroundTrees_148
+  - first:
+      213: -6218630558670358677
+    second: T_ForegroundTrees_149
+  - first:
+      213: 5977242199642035299
+    second: T_ForegroundTrees_150
+  - first:
+      213: 2362159434672907161
+    second: T_ForegroundTrees_151
+  - first:
+      213: 2357416967116348463
+    second: T_ForegroundTrees_152
+  - first:
+      213: -7020796072474690220
+    second: T_ForegroundTrees_153
+  - first:
+      213: -3062141973897812458
+    second: T_ForegroundTrees_154
+  - first:
+      213: -798432637003301983
+    second: T_ForegroundTrees_155
+  - first:
+      213: 6579667241782943463
+    second: T_ForegroundTrees_156
+  - first:
+      213: -6944361297619814032
+    second: T_ForegroundTrees_157
+  - first:
+      213: -3761700557072616907
+    second: T_ForegroundTrees_158
+  - first:
+      213: -5953408119151985853
+    second: T_ForegroundTrees_159
+  - first:
+      213: 4087088602456987033
+    second: T_ForegroundTrees_160
+  - first:
+      213: 5713118075698314975
+    second: T_ForegroundTrees_161
+  - first:
+      213: 8011224641596908721
+    second: T_ForegroundTrees_162
+  - first:
+      213: -4179818132081772235
+    second: T_ForegroundTrees_163
+  - first:
+      213: 6953722432545685390
+    second: T_ForegroundTrees_164
+  - first:
+      213: 8029510111817776882
+    second: T_ForegroundTrees_165
+  - first:
+      213: 3192511129145626052
+    second: T_ForegroundTrees_166
+  - first:
+      213: -6959637768561732965
+    second: T_ForegroundTrees_167
+  - first:
+      213: 4276053237867197503
+    second: T_ForegroundTrees_168
+  - first:
+      213: -9005171278889220982
+    second: T_ForegroundTrees_169
+  - first:
+      213: 2075599576246140922
+    second: T_ForegroundTrees_170
+  - first:
+      213: -7073753821080499964
+    second: T_ForegroundTrees_171
+  - first:
+      213: -2560927720434774018
+    second: T_ForegroundTrees_172
+  - first:
+      213: -3581673689756807562
+    second: T_ForegroundTrees_173
+  - first:
+      213: 3483201192579857269
+    second: T_ForegroundTrees_174
+  - first:
+      213: 1420067303656107155
+    second: T_ForegroundTrees_175
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: T_ForegroundTrees_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 831
+        width: 108
+        height: 369
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b1d4f3879999add0800000000000000
+      internalID: -2474277644230405706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_1
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 1013
+        width: 104
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bf9ef810170d3ee0800000000000000
+      internalID: -1279858953383141448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_2
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 831
+        width: 109
+        height: 369
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d9ae357d82c58a30800000000000000
+      internalID: 4216990538915555792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_3
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 831
+        width: 71
+        height: 369
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67b56927835805130800000000000000
+      internalID: 3553486583482440566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_4
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 831
+        width: 29
+        height: 369
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bcaf6936b9edacb0800000000000000
+      internalID: -4850964254751216456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_5
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 1182
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c843e39af76c4f60800000000000000
+      internalID: 8019899362360641730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_6
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 831
+        width: 109
+        height: 369
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d7970ac6eb7f9e60800000000000000
+      internalID: 7971226096631257042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_7
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 1013
+        width: 104
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 297d0269743f86d00800000000000000
+      internalID: 966289608857933714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_8
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 831
+        width: 109
+        height: 369
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4669083805333e030800000000000000
+      internalID: 3522715754430502500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_9
+      rect:
+        serializedVersion: 2
+        x: 1025
+        y: 831
+        width: 71
+        height: 369
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9095dc1b615360f40800000000000000
+      internalID: 5694297150445148425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_10
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 831
+        width: 29
+        height: 369
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 414b0165910fbc540800000000000000
+      internalID: 5029377400498074644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_11
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 1182
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1863b1d9ff86449b0800000000000000
+      internalID: -5096833431214803327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_12
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 1169
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e43b46a8989164360800000000000000
+      internalID: 7153433136647680846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_13
+      rect:
+        serializedVersion: 2
+        x: 1281
+        y: 1169
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19e4d82eeb0e04750800000000000000
+      internalID: 6287272190258531985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_14
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 1133
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85cd5d805da08a860800000000000000
+      internalID: 7541289486124440664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_15
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 1146
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b9291160991d75d0800000000000000
+      internalID: -3063264063647045191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_16
+      rect:
+        serializedVersion: 2
+        x: 1271
+        y: 1133
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a28639b27aba4b080800000000000000
+      internalID: -9172517806567888854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_17
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 1146
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc821928d0b5a0510800000000000000
+      internalID: 1516124338146846927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_18
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 1087
+        width: 39
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5709a5f2d0d6c2670800000000000000
+      internalID: 8515300898847232117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_19
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 1105
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6586f2e052789dd0800000000000000
+      internalID: -2479105903136701075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_20
+      rect:
+        serializedVersion: 2
+        x: 1249
+        y: 1087
+        width: 39
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a79a6ba1cf6782a10800000000000000
+      internalID: 1884887269206567290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_21
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 1105
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69a777f6abbfc9a50800000000000000
+      internalID: 6529370337932966550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_22
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 1060
+        width: 32
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f752773bdc46ba50800000000000000
+      internalID: 6536496413586642936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_23
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 1081
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12ae0b9056154e760800000000000000
+      internalID: 7486197974992742945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_24
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 1060
+        width: 32
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 660f76b1dd3c989f0800000000000000
+      internalID: -465625732041150362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_25
+      rect:
+        serializedVersion: 2
+        x: 1294
+        y: 1081
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b58a51cb8345f7480800000000000000
+      internalID: -8899301736010373029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_26
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 1032
+        width: 24
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7333cd63ee6028240800000000000000
+      internalID: 4792400573668012855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_27
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 1046
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12cd0780b40188f40800000000000000
+      internalID: 5730848440279161889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_28
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 1032
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2883f4276ca91f4a0800000000000000
+      internalID: -6561293004990105470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_29
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 1032
+        width: 24
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2f08f9394bc91b10800000000000000
+      internalID: 1952815428807429933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_30
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 1046
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52b6f21e19a353810800000000000000
+      internalID: 1744364828898585381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_31
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 1032
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20cfb1d34c1f68a60800000000000000
+      internalID: 7676088440040717314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_32
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 946
+        width: 45
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ced8f1effb135210800000000000000
+      internalID: 1320429901571481285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_33
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 990
+        width: 45
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb171db2ac09b2ef0800000000000000
+      internalID: -131852566084357698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_34
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 987
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5385bb4a18c7ed830800000000000000
+      internalID: 4097849607210096693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_35
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 946
+        width: 45
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9457ef127b2af6680800000000000000
+      internalID: -8759603842779286199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_36
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 990
+        width: 45
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecc1c2ca3904fed50800000000000000
+      internalID: 6768699767954087118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_37
+      rect:
+        serializedVersion: 2
+        x: 1297
+        y: 987
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e47f3b36f0211a4c0800000000000000
+      internalID: -4278118313718712498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_38
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 912
+        width: 43
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8090f266c10e29b0800000000000000
+      internalID: -5103139376189108086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_39
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 954
+        width: 24
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89f74e1176397b320800000000000000
+      internalID: 2573687782956629912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_40
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 926
+        width: 22
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51cddd8146b7241e0800000000000000
+      internalID: -2215072396868723691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_41
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 912
+        width: 43
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac6b5b13776c52180800000000000000
+      internalID: -9140681653441153334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_42
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 954
+        width: 24
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82823006e6c43dbe0800000000000000
+      internalID: -1453734217769605080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_43
+      rect:
+        serializedVersion: 2
+        x: 1298
+        y: 926
+        width: 22
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3a185ddd61924fb0800000000000000
+      internalID: -4665006362951411140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_44
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 881
+        width: 69
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa3599fe474b6f5a0800000000000000
+      internalID: -6487799798851611734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_45
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 892
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c43e61c19de988cb0800000000000000
+      internalID: -4861461142430096564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_46
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 881
+        width: 69
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e67c3744e074e17b0800000000000000
+      internalID: -5251681988863867026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_47
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 892
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b5f34ec4878cdaf0800000000000000
+      internalID: -370272064885230151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_48
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 495
+        width: 110
+        height: 315
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b046b53fa26f7d4f0800000000000000
+      internalID: -803903344130431989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_49
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 554
+        width: 110
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e71749e5d34bab1f0800000000000000
+      internalID: -1028311389227945602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_50
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 495
+        width: 110
+        height: 315
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d49ce5f6189638b0800000000000000
+      internalID: -5172779897605810983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_51
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 495
+        width: 58
+        height: 315
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a67b56adb5a55370800000000000000
+      internalID: 8310730921340532385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_52
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 495
+        width: 23
+        height: 315
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ecff4820b8edf7a0800000000000000
+      internalID: -6341656856979571479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_53
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 796
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aff64ab349d14d80800000000000000
+      internalID: -8268088555964268638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_54
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 790
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e201a8f44b687d60800000000000000
+      internalID: 7888172691312673506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_55
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 495
+        width: 110
+        height: 315
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9c0ec4f4a0b579f0800000000000000
+      internalID: -471276363462079331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_56
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 554
+        width: 110
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54c06718f3dd6ea10800000000000000
+      internalID: 1938479954454252613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_57
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 495
+        width: 110
+        height: 315
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 504ef3de41717e250800000000000000
+      internalID: 5973768809377424389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_58
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 495
+        width: 58
+        height: 315
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ad58e623958d72b0800000000000000
+      internalID: -5585161095810097752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_59
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 495
+        width: 23
+        height: 315
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baade3278088ec610800000000000000
+      internalID: 1643400483894647467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_60
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 796
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb0052f8710e58860800000000000000
+      internalID: 7531672343637459131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_61
+      rect:
+        serializedVersion: 2
+        x: 1289
+        y: 790
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc3948746d61300d0800000000000000
+      internalID: -3457894979311725621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_62
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 769
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a9f9ff973d87ce50800000000000000
+      internalID: 6829582629977323939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_63
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 769
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89ff1690a32a27430800000000000000
+      internalID: 3779261407466487704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_64
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 741
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16f22472b74202550800000000000000
+      internalID: 6133942803836841825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_65
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 741
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c22899876aaf95620800000000000000
+      internalID: 2763515439263351340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_66
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 720
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d19737617b8bc9070800000000000000
+      internalID: 8114563725109983517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_67
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 720
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fb294406b573ded0800000000000000
+      internalID: -2390437552587199503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_68
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 689
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28a92b8a3a05f4090800000000000000
+      internalID: -8048125345247618430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_69
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 689
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24355ad02bde97210800000000000000
+      internalID: 1331356513853592386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_70
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 646
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 974483109321c6040800000000000000
+      internalID: 4642105351955039353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_71
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 668
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4285d529b642a240800000000000000
+      internalID: 4801477913748013644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_72
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 646
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39f473da8c417a6f0800000000000000
+      internalID: -673546767136501869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_73
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 668
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 407aa4b73c78e8290800000000000000
+      internalID: -7886216623822297340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_74
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 619
+        width: 26
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dcdd584bfdeb8e10800000000000000
+      internalID: 2201114506407304400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_75
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 642
+        width: 27
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc299d59c699ab440800000000000000
+      internalID: 4952439431896863437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_76
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 636
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e30c3c847b3a59540800000000000000
+      internalID: 5014093767742046270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_77
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 619
+        width: 26
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4b5f026d65e590d0800000000000000
+      internalID: -3416572484331283638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_78
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 642
+        width: 27
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f6733c911d06e430800000000000000
+      internalID: 3811748503901927157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_79
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 636
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1388bf6bd66f6920800000000000000
+      internalID: 2985718170628162335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_80
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 601
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5681ce6dc9107a0b0800000000000000
+      internalID: -5717599428791232411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_81
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 610
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9b2cabb9b8c7f920800000000000000
+      internalID: 3024106374845705116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_82
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 601
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f0f990668b8d14e0800000000000000
+      internalID: -2009296449474793232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_83
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 610
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0333b6bef45edd90800000000000000
+      internalID: -7071120911961476339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_84
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 597
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44fef75b6ae5be900800000000000000
+      internalID: 714769035970998084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_85
+      rect:
+        serializedVersion: 2
+        x: 1294
+        y: 597
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35fb05183a29e41c0800000000000000
+      internalID: -4517512145259151533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_86
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 577
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d353553bc788e930800000000000000
+      internalID: 4172734361601528790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_87
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 578
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8acc41c226c9f220800000000000000
+      internalID: 2520263319064726158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_88
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 577
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fbd9ea543a2c5cb0800000000000000
+      internalID: -4873974292369777673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_89
+      rect:
+        serializedVersion: 2
+        x: 1295
+        y: 578
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8365e971d5dd45b0800000000000000
+      internalID: -5382410883967917171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_90
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 522
+        width: 80
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d43d749c63422e760800000000000000
+      internalID: 7485585348366947149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_91
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 522
+        width: 80
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2862dca7745335d50800000000000000
+      internalID: 6724777249713497730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_92
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 271
+        width: 90
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1865e89c217bcf10800000000000000
+      internalID: 2291049271805700124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_93
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 302
+        width: 90
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 807f9edbf14475dd0800000000000000
+      internalID: -2497452565232748792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_94
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 271
+        width: 90
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec8b1f3839d261450800000000000000
+      internalID: 6059080460270680270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_95
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 271
+        width: 57
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dbdb052765e143f0800000000000000
+      internalID: -918200617840944171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_96
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 271
+        width: 19
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a4abde7c8379dcd0800000000000000
+      internalID: -2532866268158253914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_97
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 453
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1e597a28857beac0800000000000000
+      internalID: -3824834230832505314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_98
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 271
+        width: 90
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e0360486831d2670800000000000000
+      internalID: 8515483938889019621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_99
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 302
+        width: 90
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b70ab7cdca0b3cb0800000000000000
+      internalID: -4883297492017739853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_100
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 271
+        width: 90
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76410326806009cc0800000000000000
+      internalID: -3706455860249095065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_101
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 271
+        width: 57
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1810fb173d2cf5750800000000000000
+      internalID: 6295965017489473921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_102
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 271
+        width: 19
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93afd7d6f960ae110800000000000000
+      internalID: 1290851525001607737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_103
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 453
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2924980f601c5260800000000000000
+      internalID: 7087557982645659947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_104
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 419
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a838c2b059dc52e10800000000000000
+      internalID: 2172368435297420170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_105
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 428
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0095d231bb1d2fab0800000000000000
+      internalID: -4975684036880148224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_106
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 425
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1bad5a5ff71937b0800000000000000
+      internalID: -5244133905596044515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_107
+      rect:
+        serializedVersion: 2
+        x: 1177
+        y: 419
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13c2249613faacc90800000000000000
+      internalID: -7148708831743038415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_108
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 428
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c2659a24541c91c0800000000000000
+      internalID: -4495695976298356030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_109
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 425
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aba03397cf1cccb70800000000000000
+      internalID: 8920718252023417530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_110
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 383
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6babe67a2255859f0800000000000000
+      internalID: -479539752988656970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_111
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 404
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0816acbb895011390800000000000000
+      internalID: -7849486521986293376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_112
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 383
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1901bce338b85f980800000000000000
+      internalID: -8505738925408841583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_113
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 404
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cb14466c44a383c0800000000000000
+      internalID: -4358459366324298810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_114
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 361
+        width: 24
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d2f43d4872f17410800000000000000
+      internalID: 1473225151632175827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_115
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 374
+        width: 27
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e456d513bd420d60800000000000000
+      internalID: 7854926131648419042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_116
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 361
+        width: 24
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a62207d4929168300800000000000000
+      internalID: 253918094176559722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_117
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 374
+        width: 27
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 546585bbd29c2c400800000000000000
+      internalID: 343057719887418949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_118
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 331
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b59e98362f0554a0800000000000000
+      internalID: -6605356621635873358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_119
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 338
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42bc911c2a6d5a9e0800000000000000
+      internalID: -1610645297202345180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_120
+      rect:
+        serializedVersion: 2
+        x: 1177
+        y: 331
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b98b18d24d35bd20800000000000000
+      internalID: 3293606059794205105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_121
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 338
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e02f2d23c29e54210800000000000000
+      internalID: 1316714842116256270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_122
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 312
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e3f2f174122b4310800000000000000
+      internalID: 1390242381180367843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_123
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 312
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e80ffeaca565bde10800000000000000
+      internalID: 2223465788989239438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_124
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 285
+        width: 38
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09cd480af62c96230800000000000000
+      internalID: 3632648359141235856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_125
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 295
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74af87e4370402de0800000000000000
+      internalID: -1360016223483921849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_126
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 285
+        width: 38
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f39588f3c52f0bd0800000000000000
+      internalID: -2661867331134319629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_127
+      rect:
+        serializedVersion: 2
+        x: 1181
+        y: 295
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f545ddef5705bda0800000000000000
+      internalID: -5929825225769925134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_128
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 111
+        width: 90
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc85b69dacda53130800000000000000
+      internalID: 3545931368366823627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_129
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 120
+        width: 90
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0cf2c1d515c73450800000000000000
+      internalID: 6068535720409234444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_130
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 111
+        width: 90
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04814eb7be06ac220800000000000000
+      internalID: 2506922707097229376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_131
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 111
+        width: 56
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37a543e5b393b50e0800000000000000
+      internalID: -2280165859186681229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_132
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 111
+        width: 24
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8bb2ec09e799df70800000000000000
+      internalID: 9212561539962420106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_133
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 213
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b600b50e4d87ad8b0800000000000000
+      internalID: -5126652370115428245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_134
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 206
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77d7fa5fde0557040800000000000000
+      internalID: 4644707573661924727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_135
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 111
+        width: 90
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10f41418e23f83ff0800000000000000
+      internalID: -56027614279545087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_136
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 120
+        width: 90
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ffb7b098cc0d46a0800000000000000
+      internalID: -6463495834645839887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_137
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 111
+        width: 90
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9251d92c72d0e6ab0800000000000000
+      internalID: -5013054870796823255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_138
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 111
+        width: 56
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b3dce6ec49501010800000000000000
+      internalID: 1157523291060884402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_139
+      rect:
+        serializedVersion: 2
+        x: 1096
+        y: 111
+        width: 24
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e83127d8e10441570800000000000000
+      internalID: 8436438501938041742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_140
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 213
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06b15372bcbc2d810800000000000000
+      internalID: 1788716075416099680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_141
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 206
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 479e578e16f9fda30800000000000000
+      internalID: 4242284616866982260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_142
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 192
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5f060f8c044cbca0800000000000000
+      internalID: -5999845782834507937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_143
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 192
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1f18fda7cc5fdd80800000000000000
+      internalID: -8223752381868269796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_144
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 152
+        width: 32
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 049eacf77995c9700800000000000000
+      internalID: 548411761851296064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_145
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 170
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f9f9bf520cf205d0800000000000000
+      internalID: -3097636506551322124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_146
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 172
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b442baf7d29e15ec0800000000000000
+      internalID: -3579823847158111157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_147
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 152
+        width: 32
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91ab26ea5ebb7e040800000000000000
+      internalID: 4676913333195160089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_148
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 170
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d27e22ddf682e0eb0800000000000000
+      internalID: -4751816095912761555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_149
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 172
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b677011647cf2b9a0800000000000000
+      internalID: -6218630558670358677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_150
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 0
+        width: 72
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 364532e9c1e63f250800000000000000
+      internalID: 5977242199642035299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_151
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 1
+        width: 72
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99324869d7318c020800000000000000
+      internalID: 2362159434672907161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_152
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 0
+        width: 72
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2cd270dd3a37b020800000000000000
+      internalID: 2357416967116348463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_153
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 0
+        width: 43
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45d30bb7b2f119e90800000000000000
+      internalID: -7020796072474690220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_154
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 0
+        width: 14
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 616e10249161185d0800000000000000
+      internalID: -3062141973897812458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_155
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 91
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1abf6563fb56be4f0800000000000000
+      internalID: -798432637003301983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_156
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 0
+        width: 72
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ee1fbeee7caf4b50800000000000000
+      internalID: 6579667241782943463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_157
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 1
+        width: 72
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 079766f413ca0af90800000000000000
+      internalID: -6944361297619814032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_158
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 0
+        width: 72
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5323c401641cbcbc0800000000000000
+      internalID: -3761700557072616907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_159
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 0
+        width: 43
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34bf40fabde316da0800000000000000
+      internalID: -5953408119151985853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_160
+      rect:
+        serializedVersion: 2
+        x: 1025
+        y: 0
+        width: 14
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9951ffafd6148b830800000000000000
+      internalID: 4087088602456987033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_161
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 91
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fde7cd5de92194f40800000000000000
+      internalID: 5713118075698314975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_162
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 62
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b46d32cd569d2f60800000000000000
+      internalID: 8011224641596908721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_163
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 61
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5397783fd8d4ef5c0800000000000000
+      internalID: -4179818132081772235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_164
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 62
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8ffc82c5b5908060800000000000000
+      internalID: 6953722432545685390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_165
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 61
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fe3e4f87ec8e6f60800000000000000
+      internalID: 8029510111817776882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_166
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 50
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cdc43215f31e4c20800000000000000
+      internalID: 3192511129145626052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_167
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 31
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b925c7fb2566a6f90800000000000000
+      internalID: -6959637768561732965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_168
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 50
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f34bbbba3c7975b30800000000000000
+      internalID: 4276053237867197503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_169
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 31
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a84024cee64370380800000000000000
+      internalID: -9005171278889220982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_170
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 30
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aff3a1e41d20ecc10800000000000000
+      internalID: 2075599576246140922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_171
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 12
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4094fe9c06af4dd90800000000000000
+      internalID: -7073753821080499964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_172
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 30
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: effc8008ec1c57cd0800000000000000
+      internalID: -2560927720434774018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_173
+      rect:
+        serializedVersion: 2
+        x: 1114
+        y: 12
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67ecea471c65b4ec0800000000000000
+      internalID: -3581673689756807562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_174
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 16
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57b70f4a701d65030800000000000000
+      internalID: 3483201192579857269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_ForegroundTrees_175
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 16
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39ca19750b715b310800000000000000
+      internalID: 1420067303656107155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      T_ForegroundTrees_0: -2474277644230405706
+      T_ForegroundTrees_1: -1279858953383141448
+      T_ForegroundTrees_10: 5029377400498074644
+      T_ForegroundTrees_100: -3706455860249095065
+      T_ForegroundTrees_101: 6295965017489473921
+      T_ForegroundTrees_102: 1290851525001607737
+      T_ForegroundTrees_103: 7087557982645659947
+      T_ForegroundTrees_104: 2172368435297420170
+      T_ForegroundTrees_105: -4975684036880148224
+      T_ForegroundTrees_106: -5244133905596044515
+      T_ForegroundTrees_107: -7148708831743038415
+      T_ForegroundTrees_108: -4495695976298356030
+      T_ForegroundTrees_109: 8920718252023417530
+      T_ForegroundTrees_11: -5096833431214803327
+      T_ForegroundTrees_110: -479539752988656970
+      T_ForegroundTrees_111: -7849486521986293376
+      T_ForegroundTrees_112: -8505738925408841583
+      T_ForegroundTrees_113: -4358459366324298810
+      T_ForegroundTrees_114: 1473225151632175827
+      T_ForegroundTrees_115: 7854926131648419042
+      T_ForegroundTrees_116: 253918094176559722
+      T_ForegroundTrees_117: 343057719887418949
+      T_ForegroundTrees_118: -6605356621635873358
+      T_ForegroundTrees_119: -1610645297202345180
+      T_ForegroundTrees_12: 7153433136647680846
+      T_ForegroundTrees_120: 3293606059794205105
+      T_ForegroundTrees_121: 1316714842116256270
+      T_ForegroundTrees_122: 1390242381180367843
+      T_ForegroundTrees_123: 2223465788989239438
+      T_ForegroundTrees_124: 3632648359141235856
+      T_ForegroundTrees_125: -1360016223483921849
+      T_ForegroundTrees_126: -2661867331134319629
+      T_ForegroundTrees_127: -5929825225769925134
+      T_ForegroundTrees_128: 3545931368366823627
+      T_ForegroundTrees_129: 6068535720409234444
+      T_ForegroundTrees_13: 6287272190258531985
+      T_ForegroundTrees_130: 2506922707097229376
+      T_ForegroundTrees_131: -2280165859186681229
+      T_ForegroundTrees_132: 9212561539962420106
+      T_ForegroundTrees_133: -5126652370115428245
+      T_ForegroundTrees_134: 4644707573661924727
+      T_ForegroundTrees_135: -56027614279545087
+      T_ForegroundTrees_136: -6463495834645839887
+      T_ForegroundTrees_137: -5013054870796823255
+      T_ForegroundTrees_138: 1157523291060884402
+      T_ForegroundTrees_139: 8436438501938041742
+      T_ForegroundTrees_14: 7541289486124440664
+      T_ForegroundTrees_140: 1788716075416099680
+      T_ForegroundTrees_141: 4242284616866982260
+      T_ForegroundTrees_142: -5999845782834507937
+      T_ForegroundTrees_143: -8223752381868269796
+      T_ForegroundTrees_144: 548411761851296064
+      T_ForegroundTrees_145: -3097636506551322124
+      T_ForegroundTrees_146: -3579823847158111157
+      T_ForegroundTrees_147: 4676913333195160089
+      T_ForegroundTrees_148: -4751816095912761555
+      T_ForegroundTrees_149: -6218630558670358677
+      T_ForegroundTrees_15: -3063264063647045191
+      T_ForegroundTrees_150: 5977242199642035299
+      T_ForegroundTrees_151: 2362159434672907161
+      T_ForegroundTrees_152: 2357416967116348463
+      T_ForegroundTrees_153: -7020796072474690220
+      T_ForegroundTrees_154: -3062141973897812458
+      T_ForegroundTrees_155: -798432637003301983
+      T_ForegroundTrees_156: 6579667241782943463
+      T_ForegroundTrees_157: -6944361297619814032
+      T_ForegroundTrees_158: -3761700557072616907
+      T_ForegroundTrees_159: -5953408119151985853
+      T_ForegroundTrees_16: -9172517806567888854
+      T_ForegroundTrees_160: 4087088602456987033
+      T_ForegroundTrees_161: 5713118075698314975
+      T_ForegroundTrees_162: 8011224641596908721
+      T_ForegroundTrees_163: -4179818132081772235
+      T_ForegroundTrees_164: 6953722432545685390
+      T_ForegroundTrees_165: 8029510111817776882
+      T_ForegroundTrees_166: 3192511129145626052
+      T_ForegroundTrees_167: -6959637768561732965
+      T_ForegroundTrees_168: 4276053237867197503
+      T_ForegroundTrees_169: -9005171278889220982
+      T_ForegroundTrees_17: 1516124338146846927
+      T_ForegroundTrees_170: 2075599576246140922
+      T_ForegroundTrees_171: -7073753821080499964
+      T_ForegroundTrees_172: -2560927720434774018
+      T_ForegroundTrees_173: -3581673689756807562
+      T_ForegroundTrees_174: 3483201192579857269
+      T_ForegroundTrees_175: 1420067303656107155
+      T_ForegroundTrees_18: 8515300898847232117
+      T_ForegroundTrees_19: -2479105903136701075
+      T_ForegroundTrees_2: 4216990538915555792
+      T_ForegroundTrees_20: 1884887269206567290
+      T_ForegroundTrees_21: 6529370337932966550
+      T_ForegroundTrees_22: 6536496413586642936
+      T_ForegroundTrees_23: 7486197974992742945
+      T_ForegroundTrees_24: -465625732041150362
+      T_ForegroundTrees_25: -8899301736010373029
+      T_ForegroundTrees_26: 4792400573668012855
+      T_ForegroundTrees_27: 5730848440279161889
+      T_ForegroundTrees_28: -6561293004990105470
+      T_ForegroundTrees_29: 1952815428807429933
+      T_ForegroundTrees_3: 3553486583482440566
+      T_ForegroundTrees_30: 1744364828898585381
+      T_ForegroundTrees_31: 7676088440040717314
+      T_ForegroundTrees_32: 1320429901571481285
+      T_ForegroundTrees_33: -131852566084357698
+      T_ForegroundTrees_34: 4097849607210096693
+      T_ForegroundTrees_35: -8759603842779286199
+      T_ForegroundTrees_36: 6768699767954087118
+      T_ForegroundTrees_37: -4278118313718712498
+      T_ForegroundTrees_38: -5103139376189108086
+      T_ForegroundTrees_39: 2573687782956629912
+      T_ForegroundTrees_4: -4850964254751216456
+      T_ForegroundTrees_40: -2215072396868723691
+      T_ForegroundTrees_41: -9140681653441153334
+      T_ForegroundTrees_42: -1453734217769605080
+      T_ForegroundTrees_43: -4665006362951411140
+      T_ForegroundTrees_44: -6487799798851611734
+      T_ForegroundTrees_45: -4861461142430096564
+      T_ForegroundTrees_46: -5251681988863867026
+      T_ForegroundTrees_47: -370272064885230151
+      T_ForegroundTrees_48: -803903344130431989
+      T_ForegroundTrees_49: -1028311389227945602
+      T_ForegroundTrees_5: 8019899362360641730
+      T_ForegroundTrees_50: -5172779897605810983
+      T_ForegroundTrees_51: 8310730921340532385
+      T_ForegroundTrees_52: -6341656856979571479
+      T_ForegroundTrees_53: -8268088555964268638
+      T_ForegroundTrees_54: 7888172691312673506
+      T_ForegroundTrees_55: -471276363462079331
+      T_ForegroundTrees_56: 1938479954454252613
+      T_ForegroundTrees_57: 5973768809377424389
+      T_ForegroundTrees_58: -5585161095810097752
+      T_ForegroundTrees_59: 1643400483894647467
+      T_ForegroundTrees_6: 7971226096631257042
+      T_ForegroundTrees_60: 7531672343637459131
+      T_ForegroundTrees_61: -3457894979311725621
+      T_ForegroundTrees_62: 6829582629977323939
+      T_ForegroundTrees_63: 3779261407466487704
+      T_ForegroundTrees_64: 6133942803836841825
+      T_ForegroundTrees_65: 2763515439263351340
+      T_ForegroundTrees_66: 8114563725109983517
+      T_ForegroundTrees_67: -2390437552587199503
+      T_ForegroundTrees_68: -8048125345247618430
+      T_ForegroundTrees_69: 1331356513853592386
+      T_ForegroundTrees_7: 966289608857933714
+      T_ForegroundTrees_70: 4642105351955039353
+      T_ForegroundTrees_71: 4801477913748013644
+      T_ForegroundTrees_72: -673546767136501869
+      T_ForegroundTrees_73: -7886216623822297340
+      T_ForegroundTrees_74: 2201114506407304400
+      T_ForegroundTrees_75: 4952439431896863437
+      T_ForegroundTrees_76: 5014093767742046270
+      T_ForegroundTrees_77: -3416572484331283638
+      T_ForegroundTrees_78: 3811748503901927157
+      T_ForegroundTrees_79: 2985718170628162335
+      T_ForegroundTrees_8: 3522715754430502500
+      T_ForegroundTrees_80: -5717599428791232411
+      T_ForegroundTrees_81: 3024106374845705116
+      T_ForegroundTrees_82: -2009296449474793232
+      T_ForegroundTrees_83: -7071120911961476339
+      T_ForegroundTrees_84: 714769035970998084
+      T_ForegroundTrees_85: -4517512145259151533
+      T_ForegroundTrees_86: 4172734361601528790
+      T_ForegroundTrees_87: 2520263319064726158
+      T_ForegroundTrees_88: -4873974292369777673
+      T_ForegroundTrees_89: -5382410883967917171
+      T_ForegroundTrees_9: 5694297150445148425
+      T_ForegroundTrees_90: 7485585348366947149
+      T_ForegroundTrees_91: 6724777249713497730
+      T_ForegroundTrees_92: 2291049271805700124
+      T_ForegroundTrees_93: -2497452565232748792
+      T_ForegroundTrees_94: 6059080460270680270
+      T_ForegroundTrees_95: -918200617840944171
+      T_ForegroundTrees_96: -2532866268158253914
+      T_ForegroundTrees_97: -3824834230832505314
+      T_ForegroundTrees_98: 8515483938889019621
+      T_ForegroundTrees_99: -4883297492017739853
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

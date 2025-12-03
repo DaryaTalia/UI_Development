@@ -1,0 +1,1053 @@
+fileFormatVersion: 2
+guid: 573ab01d65a40724a960914a41951798
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4138256702746826367
+    second: T_TilesMain_0
+  - first:
+      213: 192832995605090142
+    second: T_TilesMain_1
+  - first:
+      213: 233084672550223411
+    second: T_TilesMain_2
+  - first:
+      213: -2508878929917209476
+    second: T_TilesMain_3
+  - first:
+      213: 5831941358739647228
+    second: T_TilesMain_4
+  - first:
+      213: 2939556135713274738
+    second: T_TilesMain_5
+  - first:
+      213: -5996365261489114912
+    second: T_TilesMain_6
+  - first:
+      213: 1187542872643869939
+    second: T_TilesMain_7
+  - first:
+      213: -1005786951887958232
+    second: T_TilesMain_8
+  - first:
+      213: -3351004536092478279
+    second: T_TilesMain_9
+  - first:
+      213: -4774748754255700995
+    second: T_TilesMain_10
+  - first:
+      213: 3911907291713988497
+    second: T_TilesMain_11
+  - first:
+      213: 5210134011511034215
+    second: T_TilesMain_12
+  - first:
+      213: 3027888514275688344
+    second: T_TilesMain_13
+  - first:
+      213: -380317512322277017
+    second: T_TilesMain_14
+  - first:
+      213: 5036325944386513460
+    second: T_TilesMain_15
+  - first:
+      213: 1272538047130083002
+    second: T_TilesMain_16
+  - first:
+      213: 3856583471255911051
+    second: T_TilesMain_17
+  - first:
+      213: -7726931184134422012
+    second: T_TilesMain_18
+  - first:
+      213: 833142781082563878
+    second: T_TilesMain_19
+  - first:
+      213: -1900346998784756216
+    second: T_TilesMain_20
+  - first:
+      213: 4389679306920285447
+    second: T_TilesMain_21
+  - first:
+      213: -9212034464159312365
+    second: T_TilesMain_22
+  - first:
+      213: 4052226867781873295
+    second: T_TilesMain_23
+  - first:
+      213: 8447736533325899723
+    second: T_TilesMain_24
+  - first:
+      213: 5009739327050824211
+    second: T_TilesMain_25
+  - first:
+      213: -7908373668748483521
+    second: T_TilesMain_26
+  - first:
+      213: -3886589557402862748
+    second: T_TilesMain_27
+  - first:
+      213: -4852943392564826147
+    second: T_TilesMain_28
+  - first:
+      213: 2749003711935822113
+    second: T_TilesMain_29
+  - first:
+      213: 4356791723416197021
+    second: T_TilesMain_30
+  - first:
+      213: -301396258994817569
+    second: T_TilesMain_31
+  - first:
+      213: -8819900250274387631
+    second: T_TilesMain_32
+  - first:
+      213: 356870816266214313
+    second: T_TilesMain_33
+  - first:
+      213: -5100135571717950558
+    second: T_TilesMain_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: T_TilesMain_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 31
+        width: 241
+        height: 369
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f769a94bb8a0e6930800000000000000
+      internalID: 4138256702746826367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_TilesMain_1
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 351
+        width: 126
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5f040c76941da200800000000000000
+      internalID: 192832995605090142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_TilesMain_2
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 303
+        width: 126
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33eb1f556451c3300800000000000000
+      internalID: 233084672550223411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_TilesMain_3
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 255
+        width: 126
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7492d5e7ebae2dd0800000000000000
+      internalID: -2508878929917209476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_TilesMain_4
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 207
+        width: 126
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfae59e44c73fe050800000000000000
+      internalID: 5831941358739647228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_TilesMain_5
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 94
+        width: 16
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27b72822bb66bc820800000000000000
+      internalID: 2939556135713274738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_TilesMain_6
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 144
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e0f2759091a8cca0800000000000000
+      internalID: -5996365261489114912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_TilesMain_7
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 95
+        width: 32
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fc1c7763fffa7010800000000000000
+      internalID: 1187542872643869939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_TilesMain_8
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 127
+        width: 126
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82fcefc981aba02f0800000000000000
+      internalID: -1005786951887958232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_TilesMain_9
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 95
+        width: 32
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b43c79f027de71d0800000000000000
+      internalID: -3351004536092478279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_TilesMain_10
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 63
+        width: 80
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfb99d24e4facbdb0800000000000000
+      internalID: -4774748754255700995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_TilesMain_11
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 117
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1976fd4a4f2e94630800000000000000
+      internalID: 3911907291713988497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_TilesMain_12
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 80
+        width: 6
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 761db4c674d1e4840800000000000000
+      internalID: 5210134011511034215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_TilesMain_13
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 79
+        width: 17
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89f33e0bf88350a20800000000000000
+      internalID: 3027888514275688344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_TilesMain_14
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 47
+        width: 30
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 761ab20dc37d8baf0800000000000000
+      internalID: -380317512322277017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_TilesMain_15
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 47
+        width: 30
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43aed3843cf94e540800000000000000
+      internalID: 5036325944386513460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_TilesMain_16
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 69
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abe9b569c96f8a110800000000000000
+      internalID: 1272538047130083002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_TilesMain_17
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 47
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8af9daeb36558530800000000000000
+      internalID: 3856583471255911051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_TilesMain_18
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 51
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40287cde60d64c490800000000000000
+      internalID: -7726931184134422012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_TilesMain_19
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 31
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6257b99f1faef8b00800000000000000
+      internalID: 833142781082563878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_TilesMain_20
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 31
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 806747b197c90a5e0800000000000000
+      internalID: -1900346998784756216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_TilesMain_21
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 31
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 705ddd672164bec30800000000000000
+      internalID: 4389679306920285447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_TilesMain_22
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 31
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 316d0295677482080800000000000000
+      internalID: -9212034464159312365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_TilesMain_23
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 31
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8eae6bddd66c3830800000000000000
+      internalID: 4052226867781873295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_TilesMain_24
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 15
+        width: 34
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc7eaf87e936c3570800000000000000
+      internalID: 8447736533325899723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_TilesMain_25
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 15
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31a3b2e006b268540800000000000000
+      internalID: 5009739327050824211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_TilesMain_26
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 15
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f34a1337c00df3290800000000000000
+      internalID: -7908373668748483521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_TilesMain_27
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 15
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46b724bb36f001ac0800000000000000
+      internalID: -3886589557402862748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_TilesMain_28
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 15
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddf281b42b1e6acb0800000000000000
+      internalID: -4852943392564826147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_TilesMain_29
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 15
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1293a28af4c662620800000000000000
+      internalID: 2749003711935822113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_TilesMain_30
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 0
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d97959a3dfe667c30800000000000000
+      internalID: 4356791723416197021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_TilesMain_31
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 0
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd57bf503b931dbf0800000000000000
+      internalID: -301396258994817569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_TilesMain_32
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 0
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1592404c37b699580800000000000000
+      internalID: -8819900250274387631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_TilesMain_33
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 0
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ab504add1cd3f400800000000000000
+      internalID: 356870816266214313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_TilesMain_34
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 0
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a3fa6d18bda839b0800000000000000
+      internalID: -5100135571717950558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      T_TilesMain_0: 4138256702746826367
+      T_TilesMain_1: 192832995605090142
+      T_TilesMain_10: -4774748754255700995
+      T_TilesMain_11: 3911907291713988497
+      T_TilesMain_12: 5210134011511034215
+      T_TilesMain_13: 3027888514275688344
+      T_TilesMain_14: -380317512322277017
+      T_TilesMain_15: 5036325944386513460
+      T_TilesMain_16: 1272538047130083002
+      T_TilesMain_17: 3856583471255911051
+      T_TilesMain_18: -7726931184134422012
+      T_TilesMain_19: 833142781082563878
+      T_TilesMain_2: 233084672550223411
+      T_TilesMain_20: -1900346998784756216
+      T_TilesMain_21: 4389679306920285447
+      T_TilesMain_22: -9212034464159312365
+      T_TilesMain_23: 4052226867781873295
+      T_TilesMain_24: 8447736533325899723
+      T_TilesMain_25: 5009739327050824211
+      T_TilesMain_26: -7908373668748483521
+      T_TilesMain_27: -3886589557402862748
+      T_TilesMain_28: -4852943392564826147
+      T_TilesMain_29: 2749003711935822113
+      T_TilesMain_3: -2508878929917209476
+      T_TilesMain_30: 4356791723416197021
+      T_TilesMain_31: -301396258994817569
+      T_TilesMain_32: -8819900250274387631
+      T_TilesMain_33: 356870816266214313
+      T_TilesMain_34: -5100135571717950558
+      T_TilesMain_4: 5831941358739647228
+      T_TilesMain_5: 2939556135713274738
+      T_TilesMain_6: -5996365261489114912
+      T_TilesMain_7: 1187542872643869939
+      T_TilesMain_8: -1005786951887958232
+      T_TilesMain_9: -3351004536092478279
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
